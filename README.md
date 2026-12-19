@@ -4,7 +4,7 @@
 
 # Deny Everything: The Cat on the Keyboard
 
-An orange tabby sits squarely on the keyboard, one paw planted on the keys, wide innocent eyes locked on the camera. Behind it, the monitor glows with the gibberish it just typed, and a fallen mug completes the evidence it is busy denying.
+Caught mid-trespass atop the keyboard, the ginger tabby throws its forelegs skyward in a theatrical plea of innocence, yet a back foot and the tip of its tail remain pressed against the keycaps. Its enormous, pleading gaze meets the viewer while the screen over its shoulder overflows with nonsense characters.
 
 A bright, warm close-up built to read in one glance at thumbnail size — cat, keyboard, gibberish screen, spilled mug — with no real words anywhere, only keyboard-mash nonsense.
 
